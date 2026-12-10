@@ -119,7 +119,7 @@ h2{font-size:clamp(2.2rem,5.5vw,3.8rem);font-weight:800;color:var(--vermelho);ma
 
 /* PLANOS */
 .planos{background:linear-gradient(180deg,var(--creme),#FFE9CF)}
-.grid-planos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:60px;align-items:stretch}
+.grid-planos{display:grid;grid-template-columns:repeat(2,minmax(0,380px));justify-content:center;gap:22px;margin-top:60px;align-items:stretch}
 .plano{background:#fff;border-radius:30px;padding:34px 26px;display:flex;flex-direction:column;border:3px solid #F3D9BE;position:relative}
 .plano .nome{font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;color:var(--laranja)}
 .plano h3{font-size:2.2rem;color:var(--vermelho);margin:6px 0 4px}
@@ -283,28 +283,20 @@ td.top{background:#FFF1E4;font-weight:600;color:var(--vermelho)}
         <label class="check"><input type="checkbox" class="inaug"><span class="caixa"></span><span>Incluir cobertura da inauguração <b>(+R$ 100, 50% off)</b></span></label>
         <a class="btn" href="https://wa.me/5581973122626" target="_blank" rel="noopener">Quero o Império</a>
       </div>
-      <div class="plano">
-        <span class="nome">Plano 3</span><h3>Império Total</h3>
-        <div class="preco"><span class="valor" data-base="590">R$ 590</span> <small>/mês</small></div>
-        <p>O Império presente todos os dias.</p>
-        <ul><li>8 Reels por mês (2 por semana)</li><li>8 artes por mês</li><li>1 sessão de produção do cardápio (fotos e vídeos dos produtos), inclusa</li><li>Vídeos com a equipe</li><li>Cobertura de stories nos finais de semana, com a casa em funcionamento</li><li>Planejamento de conteúdo do mês</li></ul>
-        <label class="check"><input type="checkbox" class="inaug"><span class="caixa"></span><span>Incluir cobertura da inauguração <b>(+R$ 100, 50% off)</b></span></label>
-        <a class="btn" href="https://wa.me/5581973122626" target="_blank" rel="noopener">Quero o Total</a>
-      </div>
     </div>
 
     <div class="tabela">
       <table>
-        <tr><th>O que cada plano cobre</th><th>Inauguração</th><th class="top">Império</th><th>Império Total</th></tr>
-        <tr><td>Formato</td><td>Evento único</td><td class="top">Mensal</td><td>Mensal</td></tr>
-        <tr><td>Reels por mês</td><td>1 vídeo do dia</td><td class="top">8</td><td>8</td></tr>
-        <tr><td>Artes (cardápio e promoções)</td><td>—</td><td class="top">4</td><td>8</td></tr>
-        <tr><td>Stories</td><td>No dia do evento</td><td class="top">—</td><td>✓</td></tr>
-        <tr><td>Sessão de produção do cardápio</td><td>—</td><td class="top">Inclusa</td><td>Inclusa</td></tr>
-        <tr><td>Vídeos com a equipe</td><td>—</td><td class="top">✓</td><td>✓</td></tr>
-        <tr><td>Planejamento do mês</td><td>—</td><td class="top">✓</td><td>✓</td></tr>
-        <tr><td>Cobertura da inauguração</td><td>✓</td><td class="top">+R$ 100 (opcional)</td><td>+R$ 100 (opcional)</td></tr>
-        <tr><td>Valor</td><td>R$ 200</td><td class="top">R$ 390/mês</td><td>R$ 590/mês</td></tr>
+        <tr><th>O que cada plano cobre</th><th>Inauguração</th><th class="top">Império</th></tr>
+        <tr><td>Formato</td><td>Evento único</td><td class="top">Mensal</td></tr>
+        <tr><td>Reels por mês</td><td>1 vídeo do dia</td><td class="top">8</td></tr>
+        <tr><td>Artes (cardápio e promoções)</td><td>—</td><td class="top">4</td></tr>
+        <tr><td>Stories</td><td>No dia do evento</td><td class="top">—</td></tr>
+        <tr><td>Sessão de produção do cardápio</td><td>—</td><td class="top">Inclusa</td></tr>
+        <tr><td>Vídeos com a equipe</td><td>—</td><td class="top">✓</td></tr>
+        <tr><td>Planejamento do mês</td><td>—</td><td class="top">✓</td></tr>
+        <tr><td>Cobertura da inauguração</td><td>✓</td><td class="top">+R$ 100 (opcional)</td></tr>
+        <tr><td>Valor</td><td>R$ 200</td><td class="top">R$ 390/mês</td></tr>
       </table>
     </div>
   </div>
